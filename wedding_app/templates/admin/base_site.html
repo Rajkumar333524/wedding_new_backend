@@ -1,0 +1,124 @@
+{% extends "admin/base.html" %}
+{% load static %}
+
+{% block title %}Wedding Register Dashboard{% endblock %}
+
+{% block extrahead %}
+<style>
+
+body{
+    background:url("{% static 'dashboard/bg.jpg' %}") no-repeat center center fixed;
+    background-size:cover;
+}
+
+/* Remove default header look */
+#header{background:transparent;}
+#branding h1{display:none;}
+
+/* ================= HEADER ================= */
+.dashboard-header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:20px 40px;
+    border-bottom:5px solid gold;
+    background:rgba(0,0,0,0.35);
+    box-shadow:0 0 25px rgba(255,215,0,0.5);
+}
+
+.dashboard-header img{
+    height:95px;
+}
+
+.title-box{
+    text-align:center;
+    font-family:Georgia;
+}
+
+.title-box h1{
+    font-size:54px;
+    color:#ffd700;
+    margin:0;
+    text-shadow:3px 3px 10px black;
+}
+
+.title-box h3{
+    font-size:22px;
+    margin:6px 0;
+    color:white;
+}
+
+.title-box p{
+    color:#ffeb99;
+}
+
+/* ================= MAIN PANEL ================= */
+#content{
+    margin:40px;
+    padding:30px;
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(14px);
+    border-radius:22px;
+    border:5px solid gold;
+    box-shadow:0 0 40px rgba(255,215,0,0.6);
+}
+
+/* ================= MODULE TITLES ================= */
+.module caption{
+    background:linear-gradient(90deg,#b8860b,#ffd700,#b8860b);
+    color:black;
+    font-size:20px;
+    font-weight:800;
+}
+
+/* ================= BUTTONS ================= */
+.object-tools a,
+button,
+input[type=submit]{
+    background:linear-gradient(145deg,#ffcc00,#ff9900);
+    color:black !important;
+    border-radius:12px;
+    padding:10px 22px;
+    border:2px solid gold;
+    box-shadow:0 8px 15px rgba(0,0,0,0.5);
+    transition:0.25s;
+    font-weight:700;
+}
+
+.object-tools a:hover,
+button:hover,
+input[type=submit]:hover{
+    transform:translateY(-3px);
+    box-shadow:0 14px 25px rgba(0,0,0,0.7);
+}
+
+/* ================= FOOTER ================= */
+#footer{
+    text-align:center;
+    font-size:24px;
+    color:#ffd700;
+    padding:18px;
+    margin-top:30px;
+    text-shadow:2px 2px 6px black;
+}
+
+</style>
+{% endblock %}
+
+{% block branding %}
+<div class="dashboard-header">
+    <img src="{% static 'dashboard/ganesh.png' %}">
+    
+    <div class="title-box">
+        <h1>शुभ विवाह</h1>
+        <h3>ॐ श्री गणेशाय नमः</h3>
+        <p>Wedding Register App</p>
+    </div>
+
+    <img src="{% static 'dashboard/lakshmi.png' %}">
+</div>
+{% endblock %}
+
+{% block footer %}
+<div id="footer">✨ शुभ • लाभ ✨</div>
+{% endblock %}
