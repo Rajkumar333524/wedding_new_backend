@@ -25,7 +25,12 @@ SECRET_KEY = 'django-insecure-gp2vc-icakg+97@56n=gqw*w=4#1=uz9e*y)8fpi@-m=vy#y%o
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = False
 
-ALLOWED_HOSTS = [ "wedding-backend.onrender.com",]
+ALLOWED_HOSTS = [ "wedding-new-backend.onrender.com",
+    "localhost",
+    "127.0.0.1",]
+CSRF_TRUSTED_ORIGINS = [
+    "https://wedding-new-backend.onrender.com",
+]
 
 
 # Application definition
