@@ -406,7 +406,7 @@ def add_guest(request):
             status=405,
         )
 
-    user = get_authenticated_user()
+   user = get_authenticated_user(request)
 
     if user is None:
         return auth_error()
@@ -495,7 +495,7 @@ def update_guest(request, id):
             status=405,
         )
 
-    user = get_authenticated_user()
+   user = get_authenticated_user(request)
 
     if user is None:
         return auth_error()
@@ -693,7 +693,7 @@ def add_taken_money(request):
             status=405,
         )
 
-    user = get_authenticated_user(request)
+   user = get_authenticated_user(request)
 
     if user is None:
         return auth_error()
